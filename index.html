@@ -1,0 +1,131 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta name="description" content="Cecil's Elan Beauty - Professional Makeup, Gele Styling & Beauty Products in Nigeria. Elevating beauty with elegance.">
+    <title>Cecil's Elan Beauty | Home</title>
+    <!-- ===== single CSS file used by all pages ===== -->
+    <link rel="stylesheet" href="index.css">
+</head>
+<body>
+
+<!-- ================= NAVIGATION ================= -->
+<header>
+    <nav>
+        <div class="logo">
+            <img src="img2/mylogo-removebg-preview.png" alt="Cecil's Elan Beauty Logo">
+            <span class="mylogo">Cecil's Elan Beauty</span>
+        </div>
+
+        <ul class="nav-links">
+            <li><a href="index.html" class="active">Home</a></li>
+            <li><a href="gallery.html">Gallery</a></li>
+            <li><a href="services.html">Services</a></li>
+            <li><a href="about.html">About</a></li>
+            <li><a href="beautytips.html">Beauty Tips</a></li>
+            <li><a href="https://docs.google.com/forms/d/e/1FAIpQLSf8s5s_H5zmeoevZ97uZDpOf5QXi8ULxkqBFYk45EPFst2usA/viewform?usp=publish-edito" class="btn nav-cta">Book Now</a></li>
+        </ul>
+
+        <div class="burger" id="burger">
+            <div></div>
+            <div></div>
+            <div></div>
+        </div>
+    </nav>
+</header>
+
+<!-- ================= HERO ================= -->
+<section class="hero">
+    <div class="hero-content">
+        <h1>Enhancing Beauty with Elegance</h1>
+        <p>Professional Makeup • Gele Styling • Auto Geles • Beauty Products</p>
+    </div>
+</section>
+
+<!-- ================= FEATURED SERVICES ================= -->
+<section class="services-section">
+    <div class="section-heading">
+        <h2>Our Signature Services</h2>
+        <p>Crafted to make you feel confident and radiant.</p>
+    </div>
+
+    <div class="card-container">
+        <!-- card 1 -->
+        <div class="card">
+            <img src="img2/FullRichiered.jpg" alt="Professional Makeup" loading="lazy">
+            <div class="card-content">
+                <h3>Professional Makeup</h3>
+                <p>Flawless glam tailored to your event — Thanksgiving, Convocation, birthday, photoshoot or Dinner etc.</p>
+            </div>
+        </div>
+
+        <!-- card 2 -->
+        <div class="card">
+            <img src="img2/fanwkisses.jpg" alt="Gele Styling" loading="lazy">
+            <div class="card-content">
+                <h3>Gele Styling</h3>
+                <p>Elegant and structured gele styles that elevate your entire look instantly.</p>
+            </div>
+        </div>
+
+        <!-- card 3 -->
+        <div class="card">
+            <img src="img2/Ag.jpg" alt="Auto Geles" loading="lazy">
+            <div class="card-content">
+                <h3>Auto Geles</h3>
+                <p>You can make orders for your ready-to-wear auto geles for any occasion.</p>
+            </div>
+        </div>
+    </div>
+</section>
+
+<!-- ================= CALL TO ACTION ================= -->
+<section class="cta-section">
+    <div class="cta-content">
+        <h2>Ready to Experience Luxury Beauty?</h2>
+    </div>
+    <div class="c">
+        <a href="services.html" class="btn">Explore Our Services</a>
+    </div>
+</section>
+
+<!-- ================= FOOTER ================= -->
+<footer>
+    <div class="footer-container">
+        <div class="footer-brand">
+            <h3>Cecil's Elan Beauty</h3>
+            <p>Elevating beauty with elegance and excellence.</p>
+        </div>
+        <div class="footer-contact">
+            <p>📍 Bowen University, Iwo, Osun State, Nigeria</p>
+            <p>📍 Magboro, Ogun State, Nigeria</p>
+            <p>📞 +234 903 229 3088</p>
+        </div>
+        <div class="socials">
+            <a href="https://wa.me/2349032293088">WhatsApp</a>
+            <a href="https://instagram.com/cecil_elanbeauty">Instagram</a>
+            <a href="https://www.tiktok.com/@cecil_styles?is_from_webapp=1&sender_device=pc">TikTok</a>
+        </div>
+        <p class="copyright">© 2026 Cecil's Elan Beauty. All rights reserved. Designed by Cecil.</p>
+    </div>
+</footer>
+
+<!-- ================= SCRIPT ================= -->
+<script>
+    const burger = document.getElementById('burger');
+    const nav = document.querySelector('.nav-links');
+    burger.addEventListener('click', () => {
+        nav.classList.toggle('nav-active');
+    });
+
+    // optional: close menu after link click on mobile
+    document.querySelectorAll('.nav-links a').forEach(link => {
+        link.addEventListener('click', () => {
+            if (window.innerWidth <= 850) nav.classList.remove('nav-active');
+        });
+    });
+</script>
+
+</body>
+</html>

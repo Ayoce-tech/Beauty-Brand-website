@@ -1,0 +1,127 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0, maximum-scale=5.0">
+    <meta name="description" content="Professional makeup and gele styling services by Cecil's Elan Beauty - Campus packages, full glam, and more in Nigeria.">
+    <title>Services | Cecil's Elan Beauty</title>
+    <link rel="stylesheet" href="services.css">
+</head>
+<body>
+
+<!-- ================= NAVIGATION ================= -->
+<header>
+    <nav>
+        <div class="logo">
+            <img src="img2/mylogo-removebg-preview.png" alt="Cecil's Elan Beauty Logo">
+            <span class="mylogo">Cecil's Elan Beauty</span>
+        </div>
+
+        <ul class="nav-links">
+            <li><a href="index.html">Home</a></li>
+            <li><a href="gallery.html">Gallery</a></li>
+            <li><a href="services.html" class="active">Services</a></li>
+            <li><a href="about.html">About</a></li>
+            <li><a href="beautytips.html">Beauty Tips</a></li>
+            <li><a href="https://docs.google.com/forms/d/e/1FAIpQLSf8s5s_H5zmeoevZ97uZDpOf5QXi8ULxkqBFYk45EPFst2usA/viewform?usp=publish-edito" class="btn nav-cta">Book Now</a></li>
+        </ul>
+
+        <div class="burger" id="burger">
+            <div></div>
+            <div></div>
+            <div></div>
+        </div>
+    </nav> 
+</header>
+
+<!-- ================= PAGE HEADER ================= -->
+<div class="services-header">
+    <h2>CAMPUS PACKAGE</h2>
+    <h3>Makeup and Gele</h3>
+</div>
+
+<!-- ================= SERVICE CARDS ================= -->
+<div class="card-container">
+    <div class="service-card">
+        <img src="img2/Mk.jpg" alt="Full Glam Makeup" loading="lazy">
+        <h4>Full Glam - ₦10,000</h4>
+        <p>Elegant, calm and classy glam for campus events.</p>
+    </div>
+
+    <div class="service-card">
+        <img src="img2/socilasbrowngele.jpg" alt="Thanksgiving Gele Styling" loading="lazy">
+        <h4>Thanksgiving Gele - ₦5,000</h4>
+        <p>Neatly styled gele that elevates your entire look.</p>
+    </div>
+
+    <div class="service-card">
+        <img src="img2/Jayo.jpg" alt="Full Package Makeup and Gele" loading="lazy">
+        <h4>Full Package - ₦15,000</h4>
+        <p>Complete makeup + gele styling.</p>
+    </div>
+</div>
+
+<!-- ================= OTHER OPTIONS ================= -->
+<div class="opt">
+    <h3>Other Options</h3>
+</div>
+
+<div class="options-card">
+    <p>Simple styled gele (e.g bow/twist gele) - ₦3,000</p>
+    <p>Auto Geles - ₦7,000 / ₦8,000 (varies on the style chosen)</p>
+    <p>Soft glam casual look – ₦7,000</p>
+    <p>Lashes + Fixing - ₦2,000</p>
+    <p class="discount-note">(10% off for all service price - 3 friends and above)</p>
+</div>
+
+<!-- ================= CALL TO ACTION ================= -->
+<div class="cta-wrapper">
+    <a href="https://docs.google.com/forms/d/e/1FAIpQLSf8s5s_H5zmeoevZ97uZDpOf5QXi8ULxkqBFYk45EPFst2usA/viewform?usp=publish-edito" class="btn">
+        Book an Appointment with Us
+    </a>
+</div>
+
+<!-- ================= FOOTER ================= -->
+<footer>
+    <div class="footer-container">
+        <div class="footer-brand">
+            <h3>Cecil's Elan Beauty</h3>
+            <p>Elevating beauty with elegance and excellence.</p>
+        </div>
+        <div class="footer-contact">
+            <p>📍 Bowen University, Iwo, Osun State, Nigeria</p>
+            <p>📍 Magboro, Ogun State, Nigeria</p>
+            <p>📞 +234 903 229 3088</p>
+        </div>
+        <div class="socials">
+            <a href="https://wa.me/2349032293088">WhatsApp</a> 
+            <a href="https://instagram.com/cecil_elanbeauty">Instagram</a> 
+            <a href="https://www.tiktok.com/@cecil_styles?is_from_webapp=1&sender_device=pc">TikTok</a> 
+        </div>
+        <p class="copyright">
+            © 2026 Cecil's Elan Beauty. All rights reserved. Designed by Cecil.
+        </p>
+    </div>
+</footer>
+
+<!-- ================= SCRIPT ================= -->
+<script>
+    const burger = document.getElementById('burger');
+    const nav = document.querySelector('.nav-links');
+    
+    burger.addEventListener('click', () => {
+        nav.classList.toggle('nav-active');
+    });
+
+    // Close menu after link click on mobile
+    document.querySelectorAll('.nav-links a').forEach(link => {
+        link.addEventListener('click', () => {
+            if (window.innerWidth <= 850) {
+                nav.classList.remove('nav-active');
+            }
+        });
+    });
+</script>
+
+</body>
+</html>
